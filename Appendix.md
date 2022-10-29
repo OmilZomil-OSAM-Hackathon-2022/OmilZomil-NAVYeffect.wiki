@@ -1,3 +1,9 @@
+## PPT들
+
+> 구글 드라이브 공유 폴더에 저장해둠
+
+ + [Omil-Zomil Github Wiki](https://drive.google.com/drive/folders/1NoDxG0a-TSy5jpfEoYugsbxLR5aPcQai)
+
 ## Wireframes
 
 > 손으로, 혹은 피그마로 그린 와이어프레임 모음. 이를 바탕으로 피그마로 디자인, 프론트 엔드에서 개발했습니다.
