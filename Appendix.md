@@ -1,6 +1,6 @@
 ## PPT들
 
-> 구글 드라이브 공유 폴더에 저장해둠
+> 구글 드라이브 공유 폴더에 저장해두었습니다.
 
  + [Omil-Zomil Github Wiki](https://drive.google.com/drive/folders/1NoDxG0a-TSy5jpfEoYugsbxLR5aPcQai)
 
