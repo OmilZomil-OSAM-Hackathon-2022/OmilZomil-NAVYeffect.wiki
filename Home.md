@@ -19,3 +19,10 @@ We are **team NAVYeffect** and I'd like to share our experiences during the proj
 ## Issue
 *  직접 만들 수도 있는 다양한 태그, 마일스톤 등을 활용하여 소통할 수 있습니다.
 *  **버그를 발견했을 때, 도움이 필요할 때, 공지할 사항이 있을 때,** 여러 가지 issue에 대해서 쓸 수 있으며, 종결된다면 close합니다.
+
+
+## Projects
+
+* 각 이슈나 머지 등을 status에 따라 To-do, Doing, Done으로 나누는 칸반 보드 기능을 합니다.
+* 칸반 보드나 간트 차트 같은 도구들은 협업의 기본 지표입니다.
+* 저희 팀은 swit등의 프로그램도 사용하고 있지만, 깃허브에서 긴밀하게 소통하고 협업할 수 있다는 점을 들어 이 기능을 애용하려 합니다.
