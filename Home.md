@@ -1,5 +1,5 @@
-Welcome to the WEB_CLOUD_OmilZomil_NAVYeffect wiki!
-We are team NAVYEffect and I'd like to share our experiences during the project like how we've been collaborating with each other.
+Welcome to *the WEB_CLOUD_OmilZomil_NAVYeffect Wiki!*
+We are **team NAVYeffect** and I'd like to share our experiences during the project like how we've been collaborating with each other.
 
  > This picture down below shows how we managed our Github repository during the hackathon.  
 
