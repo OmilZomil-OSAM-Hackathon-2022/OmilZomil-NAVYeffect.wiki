@@ -6,3 +6,8 @@ We are **team NAVYeffect** and I'd like to share our experiences during the proj
 ![22  깃허브](https://user-images.githubusercontent.com/59905641/198863324-e27e598b-98f1-47d1-acbe-f00d5f8fa260.png)
 
 
+## Discussions
+*  공지나 토의 거리가 있을 때 사용할만 합니다.
+* 어떠한 종류의 discussion인지 정해두고 올릴 수가 있어 간편하며, 자유롭게 댓글을 달 수 있고 issue처럼 너무 많이 적을 필요가 없는 토의 사항에 적합하다 느낍니다.
+* 그래서 저희 팀은 세부 기획이 일차적으로 다 끝난 것인지, 모 팀원은 세부 분야 중 어느 업무를 맡는 것이 좋을 지 등을 이야기하기 위해 사용하고 있습니다.
+* 또한 *저희 팀*의 경우 *보안서약서 관련 질문을* 올리기도 했고, *개발과 관련된 이야기를* 나누는 등의 목적으로 사용하고 있습니다.
