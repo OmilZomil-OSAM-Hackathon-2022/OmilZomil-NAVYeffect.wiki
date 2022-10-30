@@ -6,7 +6,7 @@
 
 ## Wireframes
 
-> 손으로, 혹은 피그마로 그린 와이어프레임 모음. 이를 바탕으로 피그마로 디자인, 프론트 엔드에서 개발했습니다.
+> 손으로, 혹은 피그마로 그린 와이어프레임 모음. 이를 바탕으로 피그마에서 디자인, 프론트 엔드에서 개발했습니다.
 
 ![dark theme](https://user-images.githubusercontent.com/59905641/197348675-aff8baa3-5969-46be-b12a-02e05d93ea2e.png)
 ![white theme](https://user-images.githubusercontent.com/59905641/197348683-8dfb9852-3247-4a6b-8ec9-e658fe9ad815.png)
